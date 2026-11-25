@@ -56,3 +56,7 @@
 - **Asked:** What do I need to do to turn this in on Learning Suite?
 - **Changed:** No code changes. Checked the repo: work is committed, but no GitHub remote is set yet. Listed the submission steps (publish to GitHub, zip the folder, upload, paste the repo URL).
 - **Result:** Answered; the user still has to publish the repo and upload the zip.
+
+- **Asked:** Is https://github.com/zoo2451/beam_desktop the right repository address?
+- **Changed:** No code changes. Confirmed that the origin remote points to that URL and that GitHub's main matches the local commit (f6e24cc).
+- **Result:** Confirmed. The address is correct and the repo is fully pushed.
