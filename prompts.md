@@ -70,3 +70,7 @@
 - **Asked:** I filled in my in-app check of case 1 in spec.md; push to GitHub.
 - **Changed:** Committed my case 1 check in spec.md §12.1 (R = 10/10 kip, M<sub>max</sub> = 50 kip-ft, f<sub>b</sub> = 17.96 ksi, Δ = 0.61 in, bending and deflection PASS; all match the expected values). Pushed all local commits to GitHub.
 - **Result:** Succeeded.
+
+- **Asked:** Is everything ready to submit now?
+- **Changed:** No code changes. Checked that GitHub matches the local repo, reran the validation cases, and counted the commits.
+- **Result:** Ready, apart from my own read-through of this log. Validation: 50/50 pass.
