@@ -66,3 +66,7 @@
 - **Asked:** (Pasted the assignment requirements.) Check the project against them.
 - **Changed:** Checked every requirement against the repo. Found that `python validate.py` crashed in a regular Windows terminal (cp1252 can't print "Δ"), so `validate.py` now switches its output to UTF-8 before printing. Reran the validation cases.
 - **Result:** Fixed. 50/50 checks pass. Still to do by hand: fill in "My check in the app" in spec.md section 12.1, read over this log, and push the latest commits to GitHub.
+
+- **Asked:** I filled in my in-app check of case 1 in spec.md; push to GitHub.
+- **Changed:** Committed my case 1 check in spec.md §12.1 (R = 10/10 kip, M<sub>max</sub> = 50 kip-ft, f<sub>b</sub> = 17.96 ksi, Δ = 0.61 in, bending and deflection PASS; all match the expected values). Pushed all local commits to GitHub.
+- **Result:** Succeeded.

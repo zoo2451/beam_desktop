@@ -218,7 +218,8 @@ The agent ran `python validate.py` on 2026-11-24; it checks the app's calculatio
 
 50/50 checks passed
 
-**My check in the app:** I entered case 1 (simply supported, 20 ft, W12 × 26, 1 kip/ft from 0 to 20 ft, no point load) and saw: R = ____ / ____ kip, M<sub>max</sub> = ____ kip-ft, f<sub>b</sub> = ____ ksi, Δ = ____ in, bending ____, deflection ____. *(fill in)*
+**My check in the app:** I entered case 1 (simply supported, 20 ft, W12 × 26, 1 kip/ft from 0 to 20 ft, no point load) and saw:
+ R = 10 / 10 kip, Mmax = 50 kip-ft, fb = 17.96 ksi, Δ = 0.61 in, bending PASS, deflection PASS.
 
 ## 13. Out of scope
 
