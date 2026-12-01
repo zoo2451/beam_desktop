@@ -74,3 +74,7 @@
 - **Asked:** Is everything ready to submit now?
 - **Changed:** No code changes. Checked that GitHub matches the local repo, reran the validation cases, and counted the commits.
 - **Result:** Ready, apart from my own read-through of this log. Validation: 50/50 pass.
+
+- **Asked:** Confirmed the spec's sections are the same as the web app's, and that I read over this prompt log.
+- **Changed:** No code changes.
+- **Result:** Everything on the requirements list is done; ready to submit.
