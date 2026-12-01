@@ -60,3 +60,9 @@
 - **Asked:** Is https://github.com/zoo2451/beam_desktop the right repository address?
 - **Changed:** No code changes. Confirmed that the origin remote points to that URL and that GitHub's main matches the local commit (f6e24cc).
 - **Result:** Confirmed. The address is correct and the repo is fully pushed.
+
+## 2026-12-01
+
+- **Asked:** (Pasted the assignment requirements.) Check the project against them.
+- **Changed:** Checked every requirement against the repo. Found that `python validate.py` crashed in a regular Windows terminal (cp1252 can't print "Δ"), so `validate.py` now switches its output to UTF-8 before printing. Reran the validation cases.
+- **Result:** Fixed. 50/50 checks pass. Still to do by hand: fill in "My check in the app" in spec.md section 12.1, read over this log, and push the latest commits to GitHub.

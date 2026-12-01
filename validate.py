@@ -134,6 +134,9 @@ def main():
         rows.append((10, name, "rejected with message", f"rejected: {msg}" if m is None else "calculates",
                      m is None and bool(msg)))
 
+    # Windows consoles default to cp1252, which can't print Δ or ≤.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
     print("| Case | Quantity | Expected | Actual | Result |")
     print("|---|---|---|---|---|")
     for c, q, e, a, ok in rows:
